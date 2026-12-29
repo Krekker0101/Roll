@@ -1,0 +1,78 @@
+{
+  "entities": {
+    "LeaderboardEntry": {
+      "title": "Leaderboard Entry",
+      "description": "Public per-user, per-location best run record containing distance high score and top combo streak. Contains no PII (no email, phone, or address).",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the player who owns this record."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Public player label (first name or short nickname, 1..40 chars)."
+        },
+        "locationId": {
+          "type": "string",
+          "description": "Track biome identifier matching GameLocation.id."
+        },
+        "distanceMeters": {
+          "type": "integer",
+          "description": "Best distance achieved on this location in meters."
+        },
+        "maxCombo": {
+          "type": "integer",
+          "description": "Highest consecutive near-miss combo streak on this location."
+        },
+        "comboBonusPoints": {
+          "type": "integer",
+          "description": "Best combo bonus points earned alongside the top streak."
+        },
+        "crystalsEarned": {
+          "type": "integer",
+          "description": "Crystals earned during the player's best distance run on this location."
+        },
+        "ballId": {
+          "type": "string",
+          "description": "Equipped ball skin identifier used for the record run."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable server timestamp when this player's location record was first created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the best distance or best combo was last improved."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "locationId",
+        "distanceMeters",
+        "maxCombo",
+        "comboBonusPoints",
+        "crystalsEarned",
+        "ballId",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "google.com"
+    ]
+  },
+  "firestore": {
+    "/leaderboard/{entryId}": {
+      "schema": {
+        "$ref": "#/entities/LeaderboardEntry"
+      },
+      "description": "Shared cloud leaderboard keyed by {userId}_{locationId}. Strictly signed-in read access with zero PII, owner-scoped transactional creates/updates enforcing monotonic high scores and combo streaks, and owner-only deletes."
+    }
+  }
+}

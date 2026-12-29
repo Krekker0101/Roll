@@ -1,0 +1,6 @@
+{
+  "name": "ROLL",
+  "description": "Minimalist 3D endless arcade game where you guide a rolling sphere along an infinite geometric track.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

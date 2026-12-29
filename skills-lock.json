@@ -1,0 +1,75 @@
+{
+  "skills": {
+    "yandex-mobile-ads-android-migrate-to-8": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "4c34c7e20077b6e049011a302001f1a2a445385b66ff9680af601a938eee6f59",
+      "skillPath": "ads/yandex-mobile-ads-android-migrate-to-8/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    },
+    "yandex-mobile-ads-app-open": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "e01cee1757e5bcdcb7f6d02b0824c64f7a634b407539fb1eb7d2184995412853",
+      "skillPath": "ads/yandex-mobile-ads-app-open/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    },
+    "yandex-mobile-ads-banner": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "15b991541135efb79c8bb672767dabc5954c13e3a8d2adcda02fdbf3e7d10196",
+      "skillPath": "ads/yandex-mobile-ads-banner/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    },
+    "yandex-mobile-ads-feed": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "ee566ff1293253aedcf2d578ed497c89c8fe1d4cfd0cc0f0e4119ce5b860142c",
+      "skillPath": "ads/yandex-mobile-ads-feed/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    },
+    "yandex-mobile-ads-get-started": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "f7b1e9be6476ae20ea8e3337457584652ed0540af92df6634b33d1a7c4924d4f",
+      "skillPath": "ads/yandex-mobile-ads-get-started/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    },
+    "yandex-mobile-ads-instream": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "d999862b99c3bec59e9449425843d4a69f29ab22520206a9db924f6df83e0009",
+      "skillPath": "ads/yandex-mobile-ads-instream/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    },
+    "yandex-mobile-ads-interstitial": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "1d1039275a61eb756b3d58fb9bd04d913dd7f604cfb968174310927df11e11e0",
+      "skillPath": "ads/yandex-mobile-ads-interstitial/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    },
+    "yandex-mobile-ads-ios-migrate-to-8": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "a0581845263c2f4f75967ebccafeb2e96fdd15190b78b62b9d6251932619308d",
+      "skillPath": "ads/yandex-mobile-ads-ios-migrate-to-8/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    },
+    "yandex-mobile-ads-native": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "5044753f7e08fa0a4a1e65732dba124d778baf1d2e6161153e021b5685c9e76e",
+      "skillPath": "ads/yandex-mobile-ads-native/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    },
+    "yandex-mobile-ads-rewarded": {
+      "commit": "36bbd9390307190d21b44bfa4de89a4c26b574a0",
+      "computedHash": "2750549cbdd0ab59f07b0a836ffb7a8749d4a6726e40108723952de9cf8c0f0e",
+      "skillPath": "ads/yandex-mobile-ads-rewarded/SKILL.md",
+      "source": "yandexmobile/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
